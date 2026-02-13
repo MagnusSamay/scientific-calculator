@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scientific Calculator Pro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1>Scientific Calculator Pro</h1>
+      <p class="subtitle">Binary • Decimal • Hexadecimal • Full Scientific</p>
+    </header>
+
+    <main class="main-content">
+      <!-- Calculator Panel -->
+      <section class="calculator-panel">
+        <div class="display-area">
+          <div class="display-expression" id="expression">0</div>
+          <div class="display-result" id="result">0</div>
+          <div class="display-mode" id="angleMode">DEG</div>
+        </div>
+
+        <div class="button-grid">
+          <button class="btn fn" data-action="mode">DEG/RAD</button>
+          <button class="btn fn" data-action="clear">AC</button>
+          <button class="btn fn" data-action="backspace">⌫</button>
+          <button class="btn op" data-action="^">x^y</button>
+
+          <button class="btn fn" data-action="(">(</button>
+          <button class="btn fn" data-action=")">)</button>
+          <button class="btn fn" data-action="factorial">n!</button>
+          <button class="btn op" data-action="/">÷</button>
+
+          <button class="btn fn" data-action="sin">sin</button>
+          <button class="btn num" data-action="7">7</button>
+          <button class="btn num" data-action="8">8</button>
+          <button class="btn num" data-action="9">9</button>
+          <button class="btn op" data-action="*">×</button>
+
+          <button class="btn fn" data-action="cos">cos</button>
+          <button class="btn num" data-action="4">4</button>
+          <button class="btn num" data-action="5">5</button>
+          <button class="btn num" data-action="6">6</button>
+          <button class="btn op" data-action="-">−</button>
+
+          <button class="btn fn" data-action="tan">tan</button>
+          <button class="btn num" data-action="1">1</button>
+          <button class="btn num" data-action="2">2</button>
+          <button class="btn num" data-action="3">3</button>
+          <button class="btn op" data-action="+">+</button>
+
+          <button class="btn fn" data-action="log">log</button>
+          <button class="btn num" data-action="0">0</button>
+          <button class="btn num" data-action=".">.</button>
+          <button class="btn fn" data-action="pi">π</button>
+          <button class="btn equals" data-action="=">=</button>
+
+          <button class="btn fn" data-action="ln">ln</button>
+          <button class="btn fn" data-action="sqrt">√</button>
+          <button class="btn fn" data-action="exp">e^x</button>
+          <button class="btn fn" data-action="e">e</button>
+          <button class="btn fn" data-action="mod">mod</button>
+        </div>
+      </section>
+
+      <!-- Number System Converter -->
+      <section class="converter-panel">
+        <h2>Number System Converter</h2>
+        <div class="converter-form">
+          <div class="converter-row">
+            <label>From</label>
+            <select id="convertFrom">
+              <option value="decimal">Decimal</option>
+              <option value="binary">Binary</option>
+              <option value="hex">Hexadecimal</option>
+            </select>
+          </div>
+          <div class="converter-row">
+            <label>Value</label>
+            <input type="text" id="convertValue" placeholder="Enter number">
+          </div>
+          <div class="converter-row">
+            <label>To</label>
+            <select id="convertTo">
+              <option value="decimal">Decimal</option>
+              <option value="binary">Binary</option>
+              <option value="hex">Hexadecimal</option>
+            </select>
+          </div>
+          <button class="btn convert-btn" id="convertBtn">Convert</button>
+          <div class="converter-result" id="convertResult"></div>
+        </div>
+      </section>
+
+      <!-- History Panel -->
+      <section class="history-panel">
+        <div class="history-header">
+          <h2>History</h2>
+          <button class="btn small" id="clearHistory">Clear</button>
+        </div>
+        <div class="history-list" id="historyList">
+          <p class="empty-state">No calculations yet</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/calculator.js"></script>
+</body>
+</html>

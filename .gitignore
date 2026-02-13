@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Environment & secrets - NEVER commit
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Database (contains user data)
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs & temp
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Build / IDE
+dist/
+.cache/
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
